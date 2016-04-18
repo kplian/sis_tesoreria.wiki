@@ -1,7 +1,9 @@
 ![cabecera sol. creacion de caja](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-Sol.Creacion%20Caja%20Cabecera.png)
 
+
 Presionando el botón **Nuevo **del menú superior 
 Se abre el siguiente formulario que permite registrar una nueva solicitud de creación de caja y registrar el cajero que será asignado a cargo de determinada caja.
+
 
 ![sol. creacion caja form. nuevo](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-Sol.%20Creacion%20Caja%20form.Nuevo.png)
 
@@ -21,4 +23,4 @@ Cuando se abre un formulario para su llenado aparecen los siguientes campos:
 
 * 	**Porcentaje Compra:** Se registra un porcentaje como limite a disponer de caja.
 
-•	**Moneda:** Es posible que la caja maneje montos en Bolivianos o Dólares Americanos.
+* 	**Moneda:** Es posible que la caja maneje monto en Bolivianos o Dólares Americanos.
