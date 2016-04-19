@@ -1,7 +1,7 @@
 ![cabecera sol. creacion de caja](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-Sol.Creacion%20Caja%20Cabecera.png)
 
 
-Presionando el botón **Nuevo **del menú superior 
+Presionando el botón **Nuevo** del menú superior 
 Se abre el siguiente formulario que permite registrar una nueva solicitud de creación de caja y registrar el cajero que será asignado a cargo de determinada caja.
 
 
