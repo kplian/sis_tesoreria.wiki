@@ -6,4 +6,4 @@ Deberá emerger el siguiente formulario en el cual los campos de Siguiente Estad
 
 ![formulario crear sol. creación caja](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-Sol.%20Creacion%20Caja%20form.Crear.png)
 
-Posteriormente pasa a Visto Bueno Creación de Cajas
+Posteriormente pasa a **Visto Bueno Creación de Cajas** .
