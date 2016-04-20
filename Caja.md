@@ -1,0 +1,1 @@
+El _**cajero **_ responsable de la caja que fue creada deberá solicitar el capital, para esto se procede de la siguiente forma: en el menú izquierdo damos clic en **Cajas**, en la ventana se podrá encontrar el registro de la solicitud, en donde se pedirá capital para la caja que está en proceso. Para esto se debe presionar **Procesos de Caja**.
