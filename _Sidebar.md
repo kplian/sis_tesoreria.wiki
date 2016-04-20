@@ -6,3 +6,5 @@
 >>> [Llenado de Cajero](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Llenado-de-Caja-Cajero)
 >>> [Creación Solicitud](https://github.com/kplian/sis_tesoreria/wiki/Crear-Solicitud)
 >> [Visto Bueno Caja](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Creacion-Cajas)
+>> [Caja](https://github.com/kplian/sis_tesoreria/wiki/Caja)
+>> [VoBo Aper/Rend/Repo Cajas](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas)
