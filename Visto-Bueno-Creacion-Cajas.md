@@ -16,3 +16,4 @@ Cuando se abre un formulario para su llenado aparecen los siguientes campos:
 * 	**Funcionario Resp.:** Se define al funcionario responsable del siguiente estado.
 * 	**Proveído:** Se redacta una justificación de la aprobación o rechazo de la solicitud respectiva.
 
+Una vez llenado el formulario la solicitud pasa al siguiente estado, Caja.
