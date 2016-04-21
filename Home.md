@@ -1,7 +1,11 @@
 # Introducción
 
-_La nueva función que se implemento dentro el área de Tesorería/Pagos, **Caja** permite mejorar la administración de los recursos de caja chica o los fondos rotativos de cada una de las áreas dentro de la empresa y dar una mejor uso a la misma._
+_La funcionalidad del modulo de **Caja** dentro del Sistema de Tesorería, permite mejorar la administración de los recursos de caja chica y fondos rotativos de cada una de las áreas dentro de la empresa controlando todo el flujo de efectivo de caja._
 
-_El sistema permitirá la solicitud de creación de caja, su debida aprobación del plantel administrativo y una vez creado, registrar el uso de los fondos de la caja de manera detallada al igual que sacar reportes de la disposicion o también solicitar una recarga de fondos a la misma._
+_El sistema permite registrar la solicitud de creación de caja, su aprobación por parte del plantel administrativo, la generación de comprobante de asignación, la emisión de cheque y una vez creado permite: registrar solicitudes de efectivo, emitir reportes de entrega de efectivo, registrar documentos de descargo, registrar el detalle de gastos incurridos y emitir notas de cargo en caso de no rendir dentro del tiempo establecido._
+
+Permite también realizar la rendición de caja, la misma puede ser con reposición de fondos en sin reposición, esta funcionalidad automatiza la relación de documentos dentro de un rango de fechas con la rendición para reposición.
+
+En caso de cerrar la caja permite registrar un deposito por la devolución de saldos de caja.
 
 
