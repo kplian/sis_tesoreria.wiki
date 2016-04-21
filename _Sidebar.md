@@ -1,4 +1,6 @@
-[Introducción](https://github.com/kplian/sis_tesoreria/wiki)
+[Obligaciones de Pago](https://github.com/kplian/sis_tesoreria/wiki)
+[Libro de Bancos](https://github.com/kplian/sis_tesoreria/wiki)
+[Caja Chica](https://github.com/kplian/sis_tesoreria/wiki)
 > [Dependencia de Caja](https://github.com/kplian/sis_tesoreria/wiki/Dependencia-de-Caja)
 > [Creación de Caja](https://github.com/kplian/sis_tesoreria/wiki/Creaci%C3%B3n-de-Caja)
 
