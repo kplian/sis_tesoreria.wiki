@@ -7,7 +7,7 @@ Después de ubicar la caja que queremos reponer los fondos damos clic a **Proces
 
 [rendicion de caja reposicion  form nuevo](https://github.com/kplian/sis_tesoreria/blob/master/docs/Rendici%C3%B3n%20de%20Caja%20Chica%20para%20Reposici%C3%B3n%20form%20nuevo.png)
 
-Luego en la nueva ventana presionamos ****Nuevo**** del menú superior y generara el formulario con los siguientes campos:
+Luego en la nueva ventana presionamos **Nuevo** del menú superior y generara el formulario con los siguientes campos:
 * 	**Fecha Ini. Rend.:** Permite definir desde que fecha se hará la rendición.
 * 	**Fecha Fin Rend.:** Se define hasta cuándo será la rendición de los gastos del efectivo de caja chica.
 * 	**Tipo:** Permite elegir entre rendir y reponer para que una vez rendido los gastos se vuelva a llenar caja chica o rendir y cerrar para una vez justificado los gastos la caja se la cierre.
