@@ -10,8 +10,6 @@
 
 >>> [Creación Solicitud](https://github.com/kplian/sis_tesoreria/wiki/Crear-Solicitud)
 
->> [Visto bueno solicitud de efectivo (Gerente de área)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
-
 >> [Visto Bueno Caja](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Creacion-Cajas)
 
 >> [Caja](https://github.com/kplian/sis_tesoreria/wiki/Caja)
@@ -19,6 +17,9 @@
 >> [VoBo Aper/Rend/Repo Cajas](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas)
 
 >> [Solicitud de Efectivo](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-de-Efectivo)
+
+
+>>> [Visto bueno solicitud de efectivo (Gerente de área)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
 
 >>> [Visto bueno solicitud de efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
 
