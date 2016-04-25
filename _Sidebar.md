@@ -15,3 +15,5 @@
 >> [Caja](https://github.com/kplian/sis_tesoreria/wiki/Caja)
 
 >> [VoBo Aper/Rend/Repo Cajas](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas)
+
+>> [Solicitud de Efectivo](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-de-Efectivo)
