@@ -15,3 +15,14 @@ Cuando se abre un formulario para su llenado aparecen los siguientes campos:
 
 Con todo este procedimiento se envió una solicitud para que se valide el cheque, el personal encargado deberá acceder en el menú de la izquierda a Sistema de Contabilidad > Registros Contables > **Registros de Comprobantes** en el cual podremos ver la siguiente pantalla.
 
+![Contabilidad registro de comprobantes](https://github.com/kplian/sis_tesoreria/blob/master/docs/VoBo%20AperRendRepo%20Cajas%20(Contabilidad)%20registro%20de%20comprobantes.png)
+
+Una vez que se encuentra el trámite en la parte inferior de Transacciones se puede visualizar los detalles de nuestra solicitud y después de darle el visto bueno se debe presionar validación para confirmar el retiro de dicha cuenta para cajas.
+
+![comrpobantes registro de validacion](https://github.com/kplian/sis_tesoreria/blob/master/docs/VoBo%20AperRendRepo%20Cajas%20(Contabilidad)%20registro%20de%20comprobantes%20Validacion.png)
+
+Presionamos sí o no según corresponda, en caso de presionar **no** devolverá la solicitud a un estado anterior y en caso de **si** el sistema devolverá el siguiente mensaje.
+
+![contabilidad registro de comprobantes validacion mensaje](https://github.com/kplian/sis_tesoreria/blob/master/docs/VoBo%20AperRendRepo%20Cajas%20(Contabilidad)%20registro%20de%20comprobantes%20Validacion%20Mensaje.png)
+
+Y se generara el formato para cheques de esta manera la nueva caja chica ya está con fondos y lista para ser usada de manera satisfactoria.
