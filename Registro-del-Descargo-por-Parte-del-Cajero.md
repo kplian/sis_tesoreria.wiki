@@ -13,7 +13,9 @@ En el menú superior de Rendición de debe presionar la opción **Nuevo** y se g
 ![registro de descargo cajero formulario de rendicion](https://github.com/kplian/sis_tesoreria/blob/master/docs/Registro%20del%20Descargo%20por%20Parte%20del%20Cajero%20Formulario%20de%20rendicion.png)
 
 Cuando se abre un formulario para su llenado aparecen los siguientes campos:
-	En el área de _**Tipo:**_
+
+En el área de _**Tipo:**_
+
 * 	**Tipo Documento:** Permite definir si lo que justifica el gasto es una factura declarada o no, recibo, boleta u otro. En caso de factura se elige Compra con Crédito Fiscal.
 * 	**Moneda:** Es posible seleccionar el tipo de moneda que se facturo en este caso bolivianos.
 * 	**Fecha:** Se define al funcionario responsable del siguiente estado.
@@ -21,12 +23,15 @@ Cuando se abre un formulario para su llenado aparecen los siguientes campos:
 * 	**Nit:** Se coloca el nit de la empresa que género la factura.
 * 	**Razón Social:** Se ingresa el nombre de la empresa que género la factura.
 * 	**Cuenta Bancaria:** Se elige el número de cuenta de donde se dispondrá el dinero de la caja.
-	En el parte de _**Datos Básicos:**_
+
+En el parte de _**Datos Básicos:**_
+
 * 	**Nro. Doc.:** Se registra el número de factura.
 * 	**Código de Control:** Se ingresa el código de control de la factura.
 * 	**Obs.:** Se agrega alguna observación de la factura.
 
 En la sección de _**Detalle de Pago**_  va variando dependiendo el Tipo de Documento, en este caso como elegimos Compra con Crédito Fiscal los campos son los siguientes:
+
 * 	**Monto:** Se ingresa el monto total de la factura.
 * 	**Descuento:** En caso de haberse efectuado un descuento se lo registra.
 * 	**Monto Neto:** Se registra el monto total de la factura con descuento incluido en caso de que haya alguno.
