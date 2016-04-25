@@ -22,4 +22,8 @@
 
 >>> [Registro del Descargo por Parte del Cajero](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
 
+>>>> [Visto Bueno Facturas de Rendición (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Facturas-de-Rendici%C3%B3n-(Cajero))
+
+>>>> [Rendición de Caja Chica para Reposición](https://github.com/kplian/sis_tesoreria/wiki/Rendici%C3%B3n-de-Caja-Chica-para-Reposici%C3%B3n)
+
 
