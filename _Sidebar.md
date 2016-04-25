@@ -20,3 +20,6 @@
 
 >>> [Visto bueno solicitud de efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
 
+>>> [Registro del Descargo por Parte del Cajero](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
+
+
