@@ -11,7 +11,7 @@ O **Aprobar/Sig.** En caso de aprobarlo o rechazarlo definitivamente una vez que
 ![visto bueno siguiente](https://github.com/kplian/sis_tesoreria/blob/master/docs/vB%20sig.png)
 
 Cuando se abre un formulario para su llenado aparecen los siguientes campos:
-* 	**Siguiente Estado:** Permite definir si la solicitud de creación de caja será aprobado o rechazado.
+* 	**Siguiente Estado:** Permite definir qué área revisara la solicitud de creación de caja en el siguiente estado.
 * 	**Depto.:** Es posible seleccionar el departamento que procesara administrativamente dicho pago.
 * 	**Funcionario Resp.:** Se define al funcionario responsable del siguiente estado.
 * 	**Proveído:** Se redacta una justificación de la aprobación o rechazo de la solicitud respectiva.
