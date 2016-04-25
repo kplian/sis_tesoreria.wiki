@@ -28,4 +28,5 @@ Cuando se abre el formulario para su llenado aparecen los siguientes campos:
 * 	**Depto.:** Es posible seleccionar el departamento que procesara administrativamente dicho pago.
 * 	**Funcionario Resp.:** Se define al funcionario responsable del siguiente estado.
 * 	**Proveído:** Se redacta una justificación de la solicitud respectiva.
+
 Se presiona **Guardar** y con esto la solicitud pasa al área de presupuesto para su visto bueno.
