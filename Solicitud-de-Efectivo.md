@@ -23,4 +23,5 @@ En donde se ven los siguientes campos:
 * 	**Depto.:** Es posible seleccionar el departamento que procesara administrativamente la solicitud.
 * 	**Funcionario Resp.:** Se define al funcionario responsable del siguiente estado.
 * 	**Proveído:** Se redacta una justificación de la solicitud respectiva.
+
 Presionamos **Guardar** y pasa al siguiente estado, **Visto bueno solicitud de efectivo** del gerente de área.
