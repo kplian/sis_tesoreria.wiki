@@ -19,8 +19,8 @@ Presionamos **Guardar**, y al volver a la pantalla Proceso Caja para poder manda
 
 ![Caja-proceso de caja siguiente](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-proceso%20de%20caja%20sig.png)
 
-Cuando se abre el formulario para su llenado aparecen los siguientes campos:
-* 	**Siguiente Estado:** Permite definir al área responsable de la revisión.
+Cuando se abre el formulario aparecen los siguientes campos:
+* 	**Siguiente Estado:** Permite definir la siguiente área responsable de la revisión.
 * 	**Depto.:** Es posible seleccionar el departamento que procesara administrativamente dicho pago.
 * 	**Funcionario Resp.:** Se define al funcionario responsable del siguiente estado.
 * 	**Proveído:** Se redacta una justificación de la solicitud respectiva.
