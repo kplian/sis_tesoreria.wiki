@@ -12,7 +12,7 @@ Cuando se abre un formulario para su llenado aparecen los siguientes campos:
 
 * 	**Funcionario:** Es posible seleccionar el nombre de la persona que será encargada.
 
-* 	**Fecha Inicio:** Permite definir si es una compra Nacional o Internacional.
+* 	**Fecha Inicio:** Permite definir desde cuando el funcionario se hará responsable de la caja.
 
 * 	**Fecha Fin:** Se define hasta cuándo será la persona encargada de la caja.
 
