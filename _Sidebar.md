@@ -10,6 +10,8 @@
 
 >>> [Creación Solicitud](https://github.com/kplian/sis_tesoreria/wiki/Crear-Solicitud)
 
+>> [Visto bueno solicitud de efectivo (Gerente de área)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
+
 >> [Visto Bueno Caja](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Creacion-Cajas)
 
 >> [Caja](https://github.com/kplian/sis_tesoreria/wiki/Caja)
