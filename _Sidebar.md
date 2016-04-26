@@ -19,9 +19,9 @@
 >> [Solicitud de Efectivo](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-de-Efectivo)
 
 
->>> [Visto bueno solicitud de efectivo (Gerente de área)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
+>>> [Visto Bueno Solicitud de Efectivo (Gerente de Area)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
 
->>> [Entrega de efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
+>>> [Entrega de Efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
 
 >>> [Registro del Descargo por Parte del Solicitante](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
 
