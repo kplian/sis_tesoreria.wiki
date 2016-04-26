@@ -1,10 +1,10 @@
 Una vez concluido el registro de descargo con sus respectivos comprobantes se procede a la solicitud de  reposición de todo lo que ya se registró como gasto de caja chica.
-Para realizar el trámite el _**Cajero**_ debe ingresar al menú izquierdo a la pestaña Caja **> caja** al presionar aparecerá la siguiente interfaz. 
+Para realizar el trámite el _**Cajero**_ debe ingresar al menú izquierdo a la pestaña Caja **> caja** al presionarlo aparecerá la siguiente interfaz. 
 
 ![Rendicion de caja reposicion caja chica](https://github.com/kplian/sis_tesoreria/blob/master/docs/Rendici%C3%B3n%20de%20Caja%20Chica%20para%20Reposici%C3%B3n%20Proceso%20de%20caja.png)
 
 
-Después de ubicar la caja que queremos reponer los fondos damos clic a **Procesos Caja** del menú superior y generara la siguiente ventana.
+Después de seleccionar la caja que queremos reponer los fondos, presionamos el boton **Procesos Caja** del menú superior y generará la siguiente ventana.
 
 ![Rendicion de caja Reposicion Form nuevo](https://github.com/kplian/sis_tesoreria/blob/master/docs/Rendici%C3%B3n%20de%20Caja%20Chica%20para%20Reposici%C3%B3n%20form%20nuevo.png)
 
@@ -19,7 +19,7 @@ Después de haber llenado los campos correspondientes y haber guardado se envía
 
 ![rendicion reposicion siguiente](https://github.com/kplian/sis_tesoreria/blob/master/docs/Rendici%C3%B3n%20de%20Caja%20Chica%20para%20Reposici%C3%B3n%20siguiente.png)
 
-Y generara el siguiente formulario.
+Y generará el siguiente formulario.
 
 ![rendicion reposicion form sigueinte](https://github.com/kplian/sis_tesoreria/blob/master/docs/Rendici%C3%B3n%20de%20Caja%20Chica%20para%20Reposici%C3%B3n%20form%20siguiente.png)
 
