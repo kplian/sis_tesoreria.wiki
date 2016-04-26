@@ -1,4 +1,4 @@
-El _**cajero**_ responsable de la caja que fue creada deberá solicitar el capital, para esto se procede de la siguiente forma: en el menú izquierdo damos clic en **Cajas**, en la ventana se podrá encontrar el registro de la solicitud, en donde se pedirá capital para la caja que está en proceso. Para esto se debe presionar **Procesos de Caja**.
+El _**cajero**_ responsable de la caja que fue creada deberá solicitar la asignacion inicial del capital; para esto se procede de la siguiente forma: En el menú izquierdo damos clic en **Cajas**, en la ventana se podrá encontrar el registro de la solicitud, en donde se pedirá capital para la caja que está en proceso. Para esto se debe presionar el boton **Procesos de Caja**.
 
 ![Caja-proceso de caja](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-caja.png)
 
@@ -6,7 +6,7 @@ Y se podrá visualizar el siguiente formulario
 
 ![caja- form procesos de caja](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-caja%20procesos%20de%20caja.png)
 
-En esta ventana presionamos **Nuevo** y se visualizara el siguiente formulario
+En esta ventana presionamos el boton **Nuevo** y se visualizará el siguiente formulario
 
 ![caja-rendición de caja](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-caja%20rendicion%20de%20caja.png)
 
@@ -15,7 +15,7 @@ Aparecen los siguientes campos:
 * 	**Motivo:** Se redacta una pequeña justificación de la solicitud de capital.
 * 	**Fecha Proceso:** Define la fecha en la cual se está realizando la solicitud.
 
-Presionamos **Guardar**, y al volver a la pantalla Proceso Caja para poder mandar la solicitud damos clic a la opción **> siguiente** y generara el siguiente formulario.
+Presionamos **Guardar**, al volver a la pantalla anterior Proceso Caja, seleccionamos el nuevo registro y damos clic a la opción **> siguiente**  para mandar a contabilidad la solicitud de fondos; se generará el siguiente formulario.
 
 ![Caja-proceso de caja siguiente](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-proceso%20de%20caja%20sig.png)
 
@@ -25,5 +25,5 @@ Cuando se abre el formulario aparecen los siguientes campos:
 * 	**Funcionario Resp.:** Se define al funcionario responsable del siguiente estado.
 * 	**Proveído:** Se redacta una justificación de la solicitud respectiva.
 
-Se presiona **Guardar** y con esto se da por concluido la solicitud de capital para la nueva caja y pasa a contabilidad para la revisión y aprobación.
+Se presiona **Guardar** y con esto se da por concluido la solicitud de capital para la nueva caja y pasa a contabilidad para la revisión y generación del comprobante contable.
 
