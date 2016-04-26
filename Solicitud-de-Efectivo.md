@@ -1,3 +1,9 @@
+En caso de requerir efectivo de caja chica, es necesario seguir un flujo de aprobaciones como se muestra a continuación:
+
+![Flujo Solicitud de Efectivo de Caja Chica](https://github.com/kplian/sis_tesoreria/blob/master/docs/Flujo%20Solicitud%20de%20efectivo%20mediante%20caja%20chica.png)
+
+Para poder solicitar efectivo, se registra la solicitud con el monto y demás detalles la misma es enviada para que el gerente de área le de la revisión correspondiente y una vez aprobado pasa a revisión del cajero mismo el cual hace efectivo la solicitud. Posteriormente se procede como persona solicitante registrar los documentos de descargo como máximo dos días después de haber sido efectivo la solicitud, en caso de que el efectivo haya sido para transporte en ese caso pasa a visto bueno de GAF, caso contrario el cajero corrobora que el registro de descargo sea correcto.
+
 Para poder solicitar efectivo de caja chica lo primero que se debe hacer es elegir del menú izquierdo  dentro de la pestaña Cajas > **Solicitud de Efectivo sin detalle** o **Solicitud de Efectivo con detalle** según sea el caso. 
 
 Tanto en las solicitudes sin detalle como en solicitudes con detalle se define el monto que se está pidiendo y la justificación del porqué ese monto; la solicitud con detalle permite además registrar en que conceptos de gasto se emplea en el futuro ese dinero, a qué presupuestos afectará, las cantidades compradas y los precios unitarios.
