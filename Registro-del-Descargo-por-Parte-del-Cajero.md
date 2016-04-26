@@ -1,0 +1,5 @@
+Una vez ya registrado el descargo de cada uno del personal solicitante se procede a dar una revision general y cuando se ve necesario de volver a solicitar fondos para caja chica se procede en base al siguiente flujo:
+
+![Flujo rendicion de efectivo Cajero](https://github.com/kplian/sis_tesoreria/blob/master/docs/flujo%20rendicion%20de%20caja%20chica%20para%20reposicion.png)
+
+Para poder solicitar efectivo, como cajero se da el visto bueno de todo descargo hecho por cada uno de los que solicito efectivo y se procede a mandar la rendición por rango de fechas para que el personal de presupuestos revise el correcto registro y envié a contabilidad para que genere el comprobante contable y lo valide, una vez hecho esto el personal de tesorería imprime y entrega el cheque correspondiente a la solicitud al cajero responsable de caja.
