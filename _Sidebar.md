@@ -21,7 +21,9 @@
 
 >> [Entrega de Efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
 
-> [Registro del Descargo por Parte del Solicitante](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
+>> [Registro del Descargo por Parte del Solicitante](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
+
+> [Registro Descargo por Parte de Cajero](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
 
 >> [Visto Bueno Documentos de Descargo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Facturas-de-Rendici%C3%B3n-(Cajero))
 
