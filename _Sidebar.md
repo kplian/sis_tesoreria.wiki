@@ -1,34 +1,32 @@
 [Caja Chica](https://github.com/kplian/sis_tesoreria/wiki)
 > [Dependencia de Caja](https://github.com/kplian/sis_tesoreria/wiki/Dependencia-de-Caja)
-> [Creación de Caja](https://github.com/kplian/sis_tesoreria/wiki/Creaci%C3%B3n-de-Caja)
+> [Solicitud Apertura Caja](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Creaci%C3%B3n-Caja)
 
->> [Solicitud Apertura Caja](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Creaci%C3%B3n-Caja)
+>> [Llenado de Cabecera](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Llenado-de-Caja-Cabecera)
 
->>> [Llenado de Cabecera](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Llenado-de-Caja-Cabecera)
+>> [Llenado de Cajero](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Llenado-de-Caja-Cajero)
 
->>> [Llenado de Cajero](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-Llenado-de-Caja-Cajero)
+>> [Creación Solicitud](https://github.com/kplian/sis_tesoreria/wiki/Crear-Solicitud)
 
->>> [Creación Solicitud](https://github.com/kplian/sis_tesoreria/wiki/Crear-Solicitud)
+>> [Visto Bueno Caja](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Creacion-Cajas)
 
->>> [Visto Bueno Caja](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Creacion-Cajas)
+>> [Caja](https://github.com/kplian/sis_tesoreria/wiki/Caja)
 
->>> [Caja](https://github.com/kplian/sis_tesoreria/wiki/Caja)
-
->>> [VoBo Aper/Rend/Repo Cajas](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas)
+>> [VoBo Aper/Rend/Repo Cajas](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas)
 
 
->> [Solicitud de Efectivo Mediante Caja Chica](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-de-Efectivo)
+> [Solicitud de Efectivo Mediante Caja Chica](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-de-Efectivo)
 
->>> [Visto Bueno Solicitud de Efectivo (Gerente de Area)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
+>> [Visto Bueno Solicitud de Efectivo (Gerente de Area)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Gerente-de-%C3%A1rea))
 
->>> [Entrega de Efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
+>> [Entrega de Efectivo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-bueno-solicitud-de-efectivo-(Cajero))
 
->> [Registro del Descargo por Parte del Solicitante](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
+> [Registro del Descargo por Parte del Solicitante](https://github.com/kplian/sis_tesoreria/wiki/Registro-del-Descargo-por-Parte-del-Cajero)
 
->>>> [Visto Bueno Documentos de Descargo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Facturas-de-Rendici%C3%B3n-(Cajero))
+>> [Visto Bueno Documentos de Descargo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Facturas-de-Rendici%C3%B3n-(Cajero))
 
->>>> [Rendición de Caja Chica para Reposición (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Rendici%C3%B3n-de-Caja-Chica-para-Reposici%C3%B3n)
+>> [Rendición de Caja Chica para Reposición (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Rendici%C3%B3n-de-Caja-Chica-para-Reposici%C3%B3n)
 
->>>> [VoBo Reposicion de Cajas (Presupuestos)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Presupuestos))
+>> [VoBo Reposicion de Cajas (Presupuestos)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Presupuestos))
 
->>>> [VoBo Reposicion de Cajas (Contabilidad)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Contabilidad))
+>> [VoBo Reposicion de Cajas (Contabilidad)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Contabilidad))
