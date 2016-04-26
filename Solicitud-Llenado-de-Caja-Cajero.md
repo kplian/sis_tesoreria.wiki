@@ -1,4 +1,4 @@
-Una vez ya guardado el registro de caja se procede a llenar los datos de Cajero en la parte inferior de Solicitud  Creación Caja. Para esto se presiona el botón **Nuevo** del menú.
+Una vez guardado el registro de caja en la parte superior, se procede a llenar los datos de Cajero en la parte inferior de Solicitud  Creación Caja. Para esto se presiona el botón **Nuevo** del menú como se muestra en la siguiente imagen.
 
 ![creación cajero](https://github.com/kplian/sis_tesoreria/blob/master/docs/Caja-Sol.%20Creacion%20Caja%20Deacrip.Cajero.png)
 
