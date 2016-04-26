@@ -27,8 +27,8 @@
 
 >>>> [Visto Bueno Documentos de Descargo (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Facturas-de-Rendici%C3%B3n-(Cajero))
 
->>>> [Rendición de Caja Chica para Reposición](https://github.com/kplian/sis_tesoreria/wiki/Rendici%C3%B3n-de-Caja-Chica-para-Reposici%C3%B3n)
+>>>> [Rendición de Caja Chica para Reposición (Cajero)](https://github.com/kplian/sis_tesoreria/wiki/Rendici%C3%B3n-de-Caja-Chica-para-Reposici%C3%B3n)
 
->>>> [VoBo Aper Rend Repo Cajas (Presupuestos)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Presupuestos))
+>>>> [VoBo Reposicion de Cajas (Presupuestos)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Presupuestos))
 
->>>> [VoBo Aper Rend Repo Cajas (Contabilidad)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Contabilidad))
+>>>> [VoBo Reposicion de Cajas (Contabilidad)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Contabilidad))
