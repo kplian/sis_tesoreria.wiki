@@ -1,4 +1,6 @@
-Para poder solicitar efectivo de caja chica lo primero que se debe hacer es elegir del menú izquierdo  dentro de la pestaña Cajas > **Solicitud de Efectivo sin detalle o Solicitud de Efectivo con detalle**. Si bien en una solicitud tanto sin detalle como con detalle se define el monto que se está pidiendo y la justificación del porque ese monto, el efectivo con detalle analiza en que conceptos de gasto empleara en el futuro ese dinero, a que presupuestos afectara, las cantidades y precios unitarios para luego recién enviarlo al siguiente estado para que le autoricen el desembolso o no.
+Para poder solicitar efectivo de caja chica lo primero que se debe hacer es elegir del menú izquierdo  dentro de la pestaña Cajas > **Solicitud de Efectivo sin detalle** o **Solicitud de Efectivo con detalle** según sea el caso. 
+
+Tanto en las solicitudes sin detalle como en solicitudes con detalle se define el monto que se está pidiendo y la justificación del porqué ese monto; la solicitud con detalle permite además registrar en que conceptos de gasto se emplea en el futuro ese dinero, a qué presupuestos afectará, las cantidades compradas y los precios unitarios.
 
 En este caso elegiremos **Solicitud de Efectivo sin Detalle** y nos aparecerá la siguiente ventana.
 
@@ -14,7 +16,7 @@ Cuando se abre un formulario para su llenado aparecen los siguientes campos:
 * 	**Funcionario:** Se define el funcionario que está realizando la solicitud.
 * 	**Motivo:** Se redacta una justificación de la solicitud.
 * 	**Monto Solicitado:** Se coloca el monto a solicitar de caja chica.
-Una vez finalizado el registro y guardado se debe mandar el registro a la siguiente etapa para lo cual presionamos **> siguiente**, se visualizara el siguiente formulario. 
+Una vez finalizado el registro y guardado se debe mandar el registro a la siguiente etapa para lo cual presionamos **> siguiente**, se visualizará el siguiente formulario. 
 
 ![Sol. efectivo sin detalle form siguiente](https://github.com/kplian/sis_tesoreria/blob/master/docs/Solicitud%20de%20efectivo%20sin%20detalle%20form%20siguiente.png)
 
