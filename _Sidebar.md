@@ -35,8 +35,15 @@
 
 
 [ERP-BOA]()
->[1.	Acceso al Sistema ERP - BOA]()  
->[2.	Solicitud de Pago]()  
->>[2.1.	Llenado de Solicitud de Pago]()  
->>[2.2.	Llenado del Detalle de la Solicitud de Pago]()  
->[3.	Visto Bueno Presupuestos]()  
+>[1.Acceso al Sistema ERP - BOA]()                                                 
+>[2.Solicitud de Pago]()                                                                           
+>>[2.1.	Llenado de Solicitud de Pago]()                                          
+>>[2.2.	Llenado del Detalle de la Solicitud de Pago]()
+                                                                                                     
+>[3.Visto Bueno Presupuestos]()        
+>[4.Plan de Pagos]()      
+>[5.Visto Bueno Gerente]()       
+>[6.Visto Bueno Finanzas]()     
+>[7.Visto Bueno Sup Conta]()     
+>[8.Visto Bueno Conta]()                                         
+         
