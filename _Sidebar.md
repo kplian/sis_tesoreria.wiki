@@ -34,4 +34,4 @@
 >> [VoBo Reposicion de Cajas (Contabilidad)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Contabilidad))
 
 
-[ERP-BOA](https://github.com/kplian/sis_tesoreria/wiki)
+[ERP-BOA]()
