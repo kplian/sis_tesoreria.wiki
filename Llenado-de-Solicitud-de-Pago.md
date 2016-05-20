@@ -22,7 +22,5 @@ Nro Cuotas: El numero de cuotas que tendrá el plan de pagos
 ![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa5.png)
 
 
-En caso de que se desee modificar o borrar un registro, se debe seleccionar el registro y a continuación apretar ya sea el botón de editar  
-![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa28.png)o de eliminar 
-![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa30.png). En caso de desear editar el registro, el mismo formulario de la Imagen 5 aparecerá, pero en lugar de aparecer en blanco los campos del formulario estos ya contendrán los datos a ser modificados. 
+En caso de que se desee modificar o borrar un registro, se debe seleccionar el registro y a continuación apretar ya sea el botón de editar![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa28.png)o de eliminar![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa30.png). En caso de desear editar el registro, el mismo formulario de la Imagen 5 aparecerá, pero en lugar de aparecer en blanco los campos del formulario estos ya contendrán los datos a ser modificados. 
 
