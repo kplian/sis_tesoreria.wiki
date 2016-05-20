@@ -41,7 +41,7 @@
 >>[2.2.	Llenado del Detalle de la Solicitud de Pago](https://github.com/kplian/sis_tesoreria/wiki/Llenado-del-Detalle-de-la-Solicitud-de-Pago)
                                                                                                      
 >[3.Visto Bueno Presupuestos](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Presupuestos)        
->[4.Plan de Pagos]()      
+>[4.Plan de Pagos](https://github.com/kplian/sis_tesoreria/wiki/Plan-de-Pagos)      
 >[5.Visto Bueno Gerente]()       
 >[6.Visto Bueno Finanzas]()     
 >[7.Visto Bueno Sup Conta]()     
