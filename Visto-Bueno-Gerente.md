@@ -1,0 +1,6 @@
+#Visto Bueno Gerente
+###5.Visto Bueno Gerente
+
+El siguiente paso después de la solicitud del pago de una cuota por parte del solicitante, es el visto Bueno de por parte del gerente de área, de acuerdo al área que corresponde el solicitante, a través del ítem del menú llamado “Visto Bueno de Pagos”  se podrá acceder a la interfaz de Visto Bueno de Pagos, desde allí el gerente puede rechazar a través del botón anterior![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa18.png) o aprobar la solicitud de pago de la cuota a través del botón Aprobar/Sig![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa24.png), ver sus documentación adjunta a través del botón documentos![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa25.png)   o ingresar alguna observación a través del botón Obs Wf![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa26.png), ver Imagen 12.
+
+![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa29.png) 
