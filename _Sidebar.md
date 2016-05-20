@@ -43,7 +43,7 @@
 >[3.Visto Bueno Presupuestos](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Presupuestos)        
 >[4.Plan de Pagos](https://github.com/kplian/sis_tesoreria/wiki/Plan-de-Pagos)      
 >[5.Visto Bueno Gerente](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Gerente)       
->[6.Visto Bueno Finanzas]()     
+>[6.Visto Bueno Finanzas](https://github.com/kplian/sis_tesoreria/wiki/Visto-Bueno-Finanzas)     
 >[7.Visto Bueno Sup Conta]()     
 >[8.Visto Bueno Conta]()                                         
          
