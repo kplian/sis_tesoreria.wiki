@@ -38,7 +38,7 @@
 >[1.Acceso al Sistema ERP - BOA](https://github.com/kplian/sis_tesoreria/wiki/Acceso-al-Sistema-ERP---BOA)                                                 
 >[2.Solicitud de Pago](https://github.com/kplian/sis_tesoreria/wiki/Solicitud-de-Pago)                                                                           
 >>[2.1.	Llenado de Solicitud de Pago](https://github.com/kplian/sis_tesoreria/wiki/Llenado-de-Solicitud-de-Pago)                                          
->>[2.2.	Llenado del Detalle de la Solicitud de Pago]()
+>>[2.2.	Llenado del Detalle de la Solicitud de Pago](https://github.com/kplian/sis_tesoreria/wiki/Llenado-del-Detalle-de-la-Solicitud-de-Pago)
                                                                                                      
 >[3.Visto Bueno Presupuestos]()        
 >[4.Plan de Pagos]()      
