@@ -34,7 +34,7 @@
 >> [VoBo Reposicion de Cajas (Contabilidad)](https://github.com/kplian/sis_tesoreria/wiki/VoBo-Aper-Rend-Repo-Cajas-(Contabilidad))
 
 
-[ERP-BOA]()
+[OBLIGACIONES DE PAGO]()
 >[1.Acceso al Sistema ERP - BOA]()                                                 
 >[2.Solicitud de Pago]()                                                                           
 >>[2.1.	Llenado de Solicitud de Pago]()                                          
