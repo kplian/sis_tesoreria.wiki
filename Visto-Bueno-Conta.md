@@ -1,0 +1,6 @@
+#Visto Bueno Conta
+###8.Visto Bueno Conta
+
+El siguiente paso después del visto Bueno  por parte del supervisor del departamento de Contabilidad  es el visto bueno por parte del empleado responsable del proceso, a través del ítem del menú llamado “Visto Bueno de Pagos” se podrá acceder a la interfaz de Visto Bueno de Pagos, desde allí el supervisor del departamento de Contabilidad puede rechazar a través del botón Anterior![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa18.png)  o solicitar el devengado/pagado de la solicitud de pago de la cuota a través del botón solicitar Devengado/Pago![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa27.png), ver sus documentación adjunta a través del botón documentos![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa25.png) , ingresar alguna observación a través del botón Obs Wf![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa26.png) , designar con que cuenta bancaria y la forma de pago de la cuota a través del botón editar![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa28.png) .
+
+![](https://github.com/kplian/sis_tesoreria/blob/master/imagenes/boa29.png)
